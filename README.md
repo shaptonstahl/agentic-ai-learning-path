@@ -1,0 +1,196 @@
+# Agentic AI Learning Path (26 Weeks)
+
+This repository contains a structured, 26-week, 5-hours-per-week learning plan to master **agentic AI**, covering PyTorch fundamentals, local LLMs, prompting methods, multi-agent frameworks, RAG pipelines, planning systems, and full-stack agentic applications.
+
+The plan is optimized for:
+- A data scientist with strong Python + ML background  
+- Limited PyTorch experience  
+- A local CUDA GPU (16GB VRAM)  
+- ChatGPT Plus access  
+- Minimal API spend  
+- Hands-on implementation, not theory  
+
+It is divided into **four phases** and **26 weekly modules**, each with its own directory.
+
+---
+
+# 📌 Summary of the Full Plan
+
+### **Phase 1 — Foundations (Weeks 1–6)**
+Build the fundamentals needed for agentic systems:  
+✔ PyTorch  
+✔ Transformer internals  
+✔ Local LLM inference  
+✔ Prompt engineering workflows (ReAct, ToT)  
+✔ Structured tool use  
+
+### **Phase 2 — Agent Frameworks (Weeks 7–14)**
+Deep dive into practical tooling:  
+✔ AutoGen  
+✔ OpenAI Assistants API  
+✔ LangChain  
+✔ LangGraph  
+
+### **Phase 3 — Practical Agentic Systems (Weeks 15–22)**
+Construct agents that:  
+✔ Plan and decompose tasks  
+✔ Use tools and write code  
+✔ Perform retrieval-augmented reasoning  
+✔ Analyze and transform data  
+✔ Collaborate in multi-agent teams  
+
+### **Phase 4 — Capstones (Weeks 23–26)**
+Work on production-grade, domain-relevant agentic systems, delivered in separate repos:  
+✔ Claim Status Advisor  
+✔ ML Model Reviewer Agent  
+✔ Internal Analytics Agent  
+
+---
+
+# 🧭 Repo Structure
+
+```
+agentic-ai-learning-path/
+│
+├── week01_torch_basics/
+├── week02_transformers/
+├── week03_local_inference/
+├── week04_function_calling/
+├── week05_prompting_react/
+├── week06_planning_tots/
+│
+├── week07_autogen_intro/
+├── week08_autogen_tools/
+├── week09_autogen_multiagent/
+│
+├── week10_openai_assistants/
+├── week11_assistant_tools/
+├── week12_assistant_rag/
+│
+├── week13_langchain/
+├── week14_langgraph/
+│
+├── week15_planning_agents/
+├── week16_self_refine/
+│
+├── week17_tool_agents/
+├── week18_data_analyst_agent/
+│
+├── week19_rag_agents/
+├── week20_workflow_rag/
+│
+├── week21_multiagent_systems/
+├── week22_orchestration/
+│
+└── common/
+    ├── utils.py
+    ├── prompting/
+    ├── rag/
+    ├── config.py
+    └── device_helpers.py
+```
+
+Capstones live in **separate repositories** (Weeks 23–26).
+
+---
+
+# 📘 Detailed Weekly Breakdown
+
+## **Weeks 1–2 — PyTorch Foundations**
+- Tensors, broadcasting, autograd  
+- Manual MLP from scratch  
+- Training with `nn.Module`  
+- Multi-head attention implementation  
+- Transformer block forward pass  
+- Fine-tuning DistilBERT  
+
+## **Weeks 3–4 — Local LLMs & Function Calling**
+- Serving LLMs locally (Ollama, LM Studio, vLLM)  
+- GPU benchmarking + quantization  
+- Building FastAPI-based inference services  
+- JSON-schema function calling  
+- First agent: “Plan → Execute → Summarize”  
+
+## **Weeks 5–6 — Prompting & Reasoning Systems**
+- ReAct prompting  
+- Tree-of-Thoughts  
+- Task decomposition  
+- Tool routing  
+- Evaluation of reasoning heuristics  
+
+---
+
+## **Weeks 7–9 — AutoGen**
+- Single-agent → multi-agent  
+- Worker/Reviewer patterns  
+- Tool integration (filesystem, Python REPL)  
+- Local LLM + ChatGPT hybrid setup  
+- Project: Data Cleaning Agent Duo  
+
+---
+
+## **Weeks 10–12 — OpenAI Assistants API**
+- Persistent threads  
+- Function calling  
+- File uploads  
+- Code interpreter mode  
+- RAG pipelines with Assistants  
+- Project: Research Assistant Agent  
+
+---
+
+## **Weeks 13–14 — LangChain + LangGraph**
+- LCEL pipelines  
+- Tool integration  
+- Guardrails and schema validation  
+- State machines and branching graphs  
+- Project: LangGraph Claim Status Agent  
+
+---
+
+## **Weeks 15–16 — Planning Agents**
+- Planning with scoring functions  
+- Self-correcting loops  
+- Program synthesis agents  
+- Project: Job Applicant Reviewer Agent  
+
+---
+
+## **Weeks 17–18 — Tool-Using Agents**
+- Local tools (Python, SQLite, subprocesses)  
+- External APIs with safe wrappers  
+- Project: Autonomous Data Analyst Agent  
+
+---
+
+## **Weeks 19–20 — RAG-Enhanced Agents**
+- Long-term memory management  
+- Retrieval validation  
+- Structured memory (episodic + semantic)  
+- Project: Workflow RAG Advisor for Claims  
+
+---
+
+## **Weeks 21–22 — Multi-Agent Architectures**
+- Coordinator + specialist agents  
+- Orchestration patterns  
+- Safety, retries, and evaluation  
+- Project: Mini-AutoGPT for RCM or ML Ops  
+
+---
+
+# 🚀 Getting Started
+
+1. Clone this repo.  
+2. Start with `week01_torch_basics/`.  
+3. Work through each week’s README.  
+4. Commit your solutions as you go.  
+5. Build the capstone of your choice in a separate repo.  
+
+This repo is a **learning log**, **reference library**, and **sandbox** for building practical agentic AI skills.
+
+---
+
+### Citation
+
+> This learning path was generated by *ChatGPT 5.1 Thinking*.
